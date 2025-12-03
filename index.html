@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Multiplayer Game</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.9.0/p5.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.9.0/addons/p5.dom.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/0.9.0/addons/p5.sound.min.js"></script>
+    <script src="p5.play.js"></script>
+
+    <script src="https://www.gstatic.com/firebasejs/8.2.3/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.2.3/firebase-database.js"></script>
+
+<!-- realtime firebase made in deepa.delead profile -->
+<!-- https://console.firebase.google.com/project/hot-air-balloon-4120c/database/hot-air-balloon-4120c-default-rtdb/data -->
+    <script>
+      //Your web app's Firebase configuration here
+      const firebaseConfig = {
+  apiKey: "AIzaSyC33ayeBMKbLdjUsIVtB4Ueh58m9xdYxWs",
+  authDomain: "quiz-game-d5738.firebaseapp.com",
+  databaseURL: "https://quiz-game-d5738-default-rtdb.firebaseio.com",
+  projectId: "quiz-game-d5738",
+  storageBucket: "quiz-game-d5738.firebasestorage.app",
+  messagingSenderId: "65773717229",
+  appId: "1:65773717229:web:4e44cf903edc65ec646ee4"
+};
+
+
+    // Initialize Firebase function here
+    firebase.initializeApp(firebaseConfig);
+    </script>
+
+    
+    <link rel="stylesheet" type="text/css" href="style.css"/>
+  </head>
+  <body>
+    <script src="sketch.js"></script>
+     <script src="js/quiz.js"></script>
+     <script src="js/question.js"></script>
+      <script src="js/contestant.js"></script>
+  </body>
+</html>
